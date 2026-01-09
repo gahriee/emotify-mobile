@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="8dp"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:minWidth="60dp"
+    android:minHeight="70dp"
+    android:background="?attr/selectableItemBackground">
+    
+    <TextView
+        android:id="@+id/emojiTextView"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:textSize="28sp"
+        android:gravity="center"
+        android:textAlignment="center"
+        android:textColor="#000000"
+        android:fontFamily="sans-serif" />
+        
+    <TextView
+        android:id="@+id/descriptionTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="10sp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:textAlignment="center"
+        android:textColor="#666666"
+        android:layout_marginTop="4dp"
+        android:visibility="visible" />
+</LinearLayout> 

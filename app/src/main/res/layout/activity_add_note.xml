@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_grey">
+
+    <RelativeLayout
+        android:id="@+id/parentLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/banner1">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_alignParentTop="true"
+
+            android:layout_centerHorizontal="true"
+            android:background="#6FFFFFFF"
+
+            >
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@android:color/transparent"
+                android:gravity="center_vertical"
+
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="bottom">
+
+                    <ImageView
+                        android:id="@+id/cancelBtn"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_marginBottom="5dp"
+                        android:padding="8dp"
+                        android:src="@drawable/backof" />
+
+                    <TextView
+                        android:id="@+id/titleToolbar"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="15dp"
+                        android:layout_marginBottom="5dp"
+
+                        android:layout_weight="1"
+
+                        android:fontFamily="@font/custom_font_bold"
+                        android:text="@string/add_note"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+                </LinearLayout>
+
+
+                <ImageView
+                    android:id="@+id/saveBtn"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="bottom"
+
+                    android:layout_marginEnd="20dp"
+                    android:layout_marginBottom="5dp"
+                    android:padding="8dp"
+
+                    android:src="@drawable/right"
+                    app:tint="@color/black" />
+            </LinearLayout>
+        </androidx.appcompat.widget.Toolbar>
+
+        <ScrollView
+            android:id="@+id/scrollView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_above="@+id/attachmentOptions"
+            android:layout_below="@+id/toolbar"
+            android:layout_centerHorizontal="true"
+            android:paddingHorizontal="10dp"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:id="@+id/inputArea"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:orientation="vertical"
+                android:padding="10dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <RelativeLayout
+                        android:id="@+id/dateLayout"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:background="@drawable/round_bg"
+                        android:backgroundTint="#6FFFFFFF"
+
+                        android:padding="10dp">
+
+                        <TextView
+                            android:id="@+id/date"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentStart="true"
+                            android:layout_centerVertical="true"
+                            android:text="Friday, 16th December , 2022"
+                            android:textColor="@color/black" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_gravity="end"
+                            android:src="@drawable/ic_drop_down" />
+                    </RelativeLayout>
+
+                    <LinearLayout
+                        android:id="@+id/moodIvParent"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginStart="10dp"
+                        android:background="@drawable/round_bg"
+                        android:backgroundTint="#6FFFFFFF"
+
+                        android:orientation="vertical"
+                        android:padding="10dp"
+                        app:cardCornerRadius="10dp">
+
+                        <ImageView
+                            android:id="@+id/moodIV"
+                            android:layout_width="30dp"
+                            android:layout_height="match_parent"
+                            android:adjustViewBounds="true"
+                            android:background="@drawable/round_bg"
+                            android:backgroundTint="@color/off_white"
+                            android:padding="4dp"
+                            android:src="@drawable/m_exiting" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <com.scrat.app.richtext.RichEditText
+                    android:id="@+id/titleInp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/normal_padding"
+                    android:background="@drawable/round_bg"
+                    android:backgroundTint="#6FFFFFFF"
+                    android:gravity="start|top"
+                    android:hint="@string/title"
+                    android:padding="5dp"
+                    android:paddingStart="5dp"
+                    android:scrollbars="vertical"
+                    android:textColor="@color/black"
+                    android:textColorHint="@color/blackLight"
+                    android:textSize="17sp"
+                    app:bulletColor="@color/black"
+                    app:bulletGapWidth="8dp"
+                    app:bulletRadius="2dp"
+                    app:historyEnable="true"
+                    app:historySize="99"
+                    app:linkColor="#ff2196f3"
+                    app:linkUnderline="true"
+                    app:quoteCapWidth="2dp"
+                    app:quoteColor="#ff2196f3"
+                    app:quoteStripeWidth="8dp" />
+
+                <com.scrat.app.richtext.RichEditText
+                    android:id="@+id/descInp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:background="@drawable/round_bg"
+                    android:backgroundTint="#6FFFFFFF"
+                    android:gravity="start|top"
+                    android:hint="@string/description"
+
+                    android:padding="5dp"
+
+                    android:paddingStart="5dp"
+                    android:scrollbars="vertical"
+                    android:textColor="@color/black"
+
+                    android:textColorHint="@color/blackLight"
+                    android:textSize="17sp"
+
+                    app:bulletColor="@color/black"
+                    app:bulletGapWidth="8dp"
+                    app:bulletRadius="2dp"
+                    app:historyEnable="true"
+                    app:historySize="99"
+                    app:linkColor="#ff2196f3"
+                    app:linkUnderline="true"
+                    app:quoteCapWidth="2dp"
+                    app:quoteColor="#ff2196f3"
+                    app:quoteStripeWidth="8dp" />
+
+                <LinearLayout
+                    android:id="@+id/otherViewsLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+            </LinearLayout>
+        </ScrollView>
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/saveAnimation"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:layout_centerInParent="true"
+            android:layout_margin="20dp"
+            app:lottie_rawRes="@raw/save_animation"
+            android:visibility="gone" />
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/deleteAnimation"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_centerInParent="true"
+            android:visibility="gone"
+            app:lottie_rawRes="@raw/delete_animation" />
+
+        <LinearLayout
+            android:id="@+id/attachmentOptions"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+
+            android:layout_alignParentBottom="true"
+            android:layout_centerInParent="true"
+            android:layout_centerHorizontal="true"
+            android:layout_margin="10dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/round_bg"
+
+            android:backgroundTint="@color/white"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="10dp">
+
+            <ImageView
+                android:id="@+id/recordVoiceBtn"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_margin="5dp"
+                android:padding="5dp"
+                android:src="@drawable/mic" />
+
+            <!--            <View-->
+            <!--                android:layout_width="2dp"-->
+            <!--                android:layout_height="match_parent"-->
+            <!--                android:background="@color/white" />-->
+
+            <ImageView
+                android:id="@+id/attachPhotoBtn"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_margin="5dp"
+                android:padding="5dp"
+
+                android:src="@drawable/gal" />
+
+            <!--            <View-->
+            <!--                android:layout_width="2dp"-->
+            <!--                android:layout_height="match_parent"-->
+            <!--                android:background="@color/white" />-->
+
+            <ImageView
+                android:id="@+id/editTextFontBtn"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_margin="5dp"
+                android:padding="5dp"
+
+                android:src="@drawable/tt" />
+
+            <!--            <View-->
+            <!--                android:layout_width="2dp"-->
+            <!--                android:layout_height="match_parent"-->
+
+            <!--                android:background="@color/white" />-->
+
+            <ImageView
+                android:id="@+id/addEmojiBtn"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_margin="5dp"
+                android:padding="5dp"
+
+                android:src="@drawable/emo" />
+
+            <ImageView
+                android:id="@+id/deleteBtn"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_margin="5dp"
+                android:padding="5dp"
+
+                android:src="@drawable/delete" />
+
+        </LinearLayout>
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/banner1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:gravity="center">
+
+        <RelativeLayout
+            android:id="@+id/nativeLay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_gravity="center"
+            android:gravity="center" />
+    </RelativeLayout>
+</RelativeLayout>

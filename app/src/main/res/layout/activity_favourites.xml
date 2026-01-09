@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:id="@+id/parentLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/banner1">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_alignParentTop="true"
+
+            android:layout_centerHorizontal="true"
+            android:background="#6FFFFFFF"
+
+            >
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@android:color/transparent"
+                android:gravity="center_vertical"
+
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="bottom">
+
+                    <ImageView
+                        android:id="@+id/cancelBtn"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_marginBottom="5dp"
+                        android:padding="8dp"
+                        android:src="@drawable/backof" />
+
+                    <TextView
+                        android:id="@+id/titleToolbar"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="15dp"
+                        android:layout_marginBottom="5dp"
+
+                        android:layout_weight="1"
+
+                        android:fontFamily="@font/custom_font_bold"
+                        android:text="@string/favourites"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+                </LinearLayout>
+
+
+                <ImageView
+                    android:id="@+id/saveBtn"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="bottom"
+
+                    android:layout_marginEnd="20dp"
+                    android:layout_marginBottom="5dp"
+                    android:padding="8dp"
+android:visibility="invisible"
+                    android:src="@drawable/right"
+                    app:tint="@color/black" />
+            </LinearLayout>
+        </androidx.appcompat.widget.Toolbar>
+        <!--        <androidx.appcompat.widget.Toolbar-->
+        <!--            android:id="@+id/toolbar"-->
+
+        <!--            android:layout_width="match_parent"-->
+        <!--            android:layout_height="100dp"-->
+
+        <!--            android:background="#6FFFFFFF"-->
+
+        <!--           -->
+        <!--            android:layout_centerHorizontal="true">-->
+        <!--            <LinearLayout-->
+        <!--                android:gravity="center_vertical"-->
+        <!--                android:orientation="horizontal"-->
+        <!--                -->
+        <!--                android:background="@android:color/transparent"-->
+        <!--                android:layout_width="match_parent"-->
+        <!--                android:layout_height="match_parent">-->
+        <!--                <ImageView-->
+        <!--                    android:id="@+id/cancelBtn"-->
+        <!--                    android:layout_width="30dp"-->
+        <!--                    android:layout_height="match_parent"-->
+        <!--                    android:src="@drawable/ic_next_icon"-->
+        <!--                    android:scaleX="-1"-->
+        <!--                    -->
+        <!--                    android:layout_gravity="bottom"-->
+        <!--                    app:tint="@color/black"/>-->
+        <!--                <TextView-->
+        <!--                    android:textSize="20sp"-->
+        <!--                    android:textColor="@color/black"-->
+        <!--                    android:id="@+id/titleTv"-->
+        <!--                    android:layout_width="wrap_content"-->
+        <!--                    android:layout_height="match_parent"-->
+        <!--                  -->
+        <!--                    -->
+        <!--                    android:text="@string/favourites"-->
+        <!--                    android:fontFamily="@font/custom_font_bold"-->
+        <!--                    android:layout_marginStart="10dp"/>-->
+        <!--            </LinearLayout>-->
+        <!--        </androidx.appcompat.widget.Toolbar>-->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/toolbar"
+            android:layout_centerInParent="true"
+            android:layout_marginLeft="@dimen/normal_padding"
+            android:layout_marginTop="10dp"
+            android:layout_marginRight="@dimen/normal_padding" />
+
+        <TextView
+            android:id="@+id/emptyTv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="@string/empty"
+            android:textColor="@color/black"
+            android:visibility="gone" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/banner1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:gravity="center">
+
+        <RelativeLayout
+            android:id="@+id/nativeLay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_gravity="center"
+            android:layout_marginTop="10dp"
+            android:gravity="center" />
+    </RelativeLayout>
+</RelativeLayout>

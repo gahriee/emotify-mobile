@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:icon="@drawable/ic_home"
+        android:id="@+id/menu_home"
+        android:title="@string/home"/>
+    <item
+        android:icon="@drawable/ic_calendar"
+        android:id="@+id/menu_calendar"
+        android:title="@string/calendar"/>
+    <item
+
+
+        android:title="@string/calendar"/>
+    <item
+        android:icon="@drawable/ic_insights"
+        android:id="@+id/menu_insights"
+        android:title="@string/insights"/>
+    <item
+        android:icon="@drawable/ic_settings"
+        android:id="@+id/menu_settings"
+        android:title="@string/settings"/>
+</menu>

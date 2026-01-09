@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_marginHorizontal="20dp"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="150dp"
+    app:cardBackgroundColor="#323232"
+    app:cardCornerRadius="10dp">
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:paddingHorizontal="5dp"
+            android:layout_height="wrap_content">
+            <TextView
+                android:textColor="@color/white"
+                android:id="@+id/recordingNameTv"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+                android:text="Recording Name"
+                android:layout_weight="1"/>
+            <TextView
+                android:textColor="@color/white"
+                android:id="@+id/tvPathRecording"
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <ImageView
+                android:id="@+id/closeDialogIv"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:padding="8dp"
+                android:src="@drawable/ic_close"
+                app:tint="@color/white"/>
+        </LinearLayout>
+        <LinearLayout
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="5dp"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <ImageView
+                android:id="@+id/playIV"
+                android:layout_width="50dp"
+                android:padding="8dp"
+
+                android:layout_height="50dp"
+                android:src="@drawable/ic_pause"/>
+            <SeekBar
+                android:id="@+id/recordingProgress"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:layout_weight="1"
+                android:foregroundTint="@color/white"
+                android:thumbTint="@color/white"/>
+            <TextView
+                android:textColor="@color/white"
+                android:id="@+id/durationRecordingTv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="04:04"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

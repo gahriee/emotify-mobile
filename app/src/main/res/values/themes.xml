@@ -1,0 +1,69 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.AppCompat.Dialog.MinWidth" parent="@style/Base.Theme.AppCompat.Dialog">
+        <item name="android:windowMinWidthMajor">@dimen/abc_dialog_min_width_major</item>
+        <item name="android:windowMinWidthMinor">@dimen/abc_dialog_min_width_minor</item>
+    </style>
+    <style name="MySpinnerTheme" parent="@android:style/Widget.TextView.SpinnerItem">
+        <item name="android:textSize">24sp</item>
+    </style>
+    <style name="Circular" parent="">
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="CustomDialogTheme" parent="Theme.AppCompat.Dialog">
+        <item name="android:height">20dp</item>
+        <item name="android:paddingBottom">20dp</item>
+    </style>
+
+    <style name="Theme.MyDiary" parent="@style/Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="android:fontFamily">@font/custom_font</item>
+        <item name="android:colorAccent">@color/black</item>
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:navigationBarColor">@color/black</item>
+
+
+        <item name="colorAccent">@color/black</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="colorPrimary">@color/black</item>
+        <item name="colorPrimaryVariant">@color/black</item>
+        <item name="colorSecondary">@color/black</item>
+        <item name="colorSecondaryVariant">@color/black</item>
+
+    </style>
+    <declare-styleable name="RichEditText">
+        <!-- Bullet attributes -->
+        <attr name="bulletColor" format="color" />
+        <attr name="bulletRadius" format="dimension" />
+        <attr name="bulletGapWidth" format="dimension" />
+
+        <!-- History attributes -->
+        <attr name="historyEnable" format="boolean" />
+        <attr name="historySize" format="integer" />
+
+        <!-- Link attributes -->
+        <attr name="linkColor" format="color" />
+        <attr name="linkUnderline" format="boolean" />
+
+        <!-- Quote attributes -->
+        <attr name="quoteColor" format="color" />
+        <attr name="quoteStripeWidth" format="dimension" />
+        <attr name="quoteCapWidth" format="dimension" />
+        <attr name="quoteGapWidth" format="dimension" />
+    </declare-styleable>
+
+    <!-- Theme with no ActionBar for login, register, and profile screens -->
+    <style name="Theme.NoActionBar" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:fontFamily">@font/custom_font</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/black</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorAccent">@color/colorPrimary</item>
+    </style>
+
+</resources>
